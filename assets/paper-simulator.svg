@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+<defs>
+<filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".89" numOctaves="3" stitchTiles="stitch" seed="190"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="1.94" intercept="-.45"/><feFuncG type="linear" slope="1.94" intercept="-.45"/><feFuncB type="linear" slope="1.94" intercept="-.45"/><feFuncA type="linear" slope="0" intercept="1"/></feComponentTransfer></filter>
+<filter id="shadow" x="-100%" y="-170%" width="300%" height="440%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="20"/></filter>
+<filter id="soft" x="-100%" y="-170%" width="300%" height="440%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="fine" x="-100%" y="-170%" width="300%" height="440%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.8"/></filter>
+<radialGradient id="cloud" >
+<stop offset="0%" stop-color="#205549" stop-opacity="0.45"/>
+<stop offset="48%" stop-color="#205549" stop-opacity="0.17"/>
+<stop offset="100%" stop-color="#205549" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ground" x1="0" y1="0" x2=".87" y2="1">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.21"/>
+<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="800" height="500" fill="#deece6"/><rect width="800" height="500" fill="url(#ground)"/>
+<defs>
+<linearGradient id="slab" x1=".25" y1=".09" x2=".79" y2=".88">
+<stop offset="0%" stop-color="#f6fff8" stop-opacity="0.72"/>
+<stop offset="20%" stop-color="#a7e3d1" stop-opacity="0.56"/>
+<stop offset="45%" stop-color="#51bdae" stop-opacity="0.43"/>
+<stop offset="75%" stop-color="#259187" stop-opacity="0.47"/>
+<stop offset="100%" stop-color="#076d66" stop-opacity="0.63"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1=".05" x2=".7" y2=".81">
+<stop offset="0%" stop-color="#a1d3c2" stop-opacity="1"/>
+<stop offset="26%" stop-color="#409e8e" stop-opacity="1"/>
+<stop offset="45%" stop-color="#127b70" stop-opacity="1"/>
+<stop offset="78%" stop-color="#08615a" stop-opacity="1"/>
+<stop offset="100%" stop-color="#095446" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="lit" x1=".19" y1=".23" x2=".84" y2=".84">
+<stop offset="0%" stop-color="#fdfffc" stop-opacity="0.91"/>
+<stop offset="32%" stop-color="#c5f6eb" stop-opacity="0.68"/>
+<stop offset="65%" stop-color="#a0c9bf" stop-opacity="0.35"/>
+<stop offset="100%" stop-color="#aef2df" stop-opacity="0.56"/>
+</linearGradient>
+<linearGradient id="arc" x1="0" y1="0" x2="1" y2=".2">
+<stop offset="0%" stop-color="#337868" stop-opacity="0.97"/>
+<stop offset="47%" stop-color="#1d9987" stop-opacity="0.96"/>
+<stop offset="73%" stop-color="#03816c" stop-opacity="0.98"/>
+<stop offset="100%" stop-color="#00675b" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="ball" cx=".52" cy=".5" r=".54" fx=".28" fy=".18">
+<stop offset="0%" stop-color="#eef9e9" stop-opacity="1"/>
+<stop offset="23%" stop-color="#76d4b4" stop-opacity="1"/>
+<stop offset="58%" stop-color="#25967c" stop-opacity="1"/>
+<stop offset="90%" stop-color="#086157" stop-opacity="1"/>
+<stop offset="100%" stop-color="#338679" stop-opacity="1"/>
+</radialGradient>
+</defs>
+<ellipse cx="418" cy="409" rx="181" ry="32" fill="url(#cloud)" opacity="0.73"/>
+<g transform="translate(400 233)">
+<g transform="rotate(-24)">
+<path d="M-239 0A239 71 0 0 1 239 0" fill="none" stroke="url(#arc)" stroke-width="1.9" opacity="0.78"/>
+</g>
+<g transform="rotate(29)">
+<ellipse cx="0" cy="-133.81" rx="88.31" ry="34.44" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="-135.91" rx="88.31" ry="34.44" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="-135.21" rx="87.79" ry="34.44" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="-111.16" rx="120.23" ry="46.89" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="-113.26" rx="120.23" ry="46.89" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="-112.56" rx="119.71" ry="46.89" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="-88.51" rx="141.07" ry="55.02" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="-90.61" rx="141.07" ry="55.02" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="-89.91" rx="140.55" ry="55.02" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="-65.86" rx="155.36" ry="60.59" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="-67.96" rx="155.36" ry="60.59" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="-67.26" rx="154.84" ry="60.59" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="-43.2" rx="164.81" ry="64.28" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="-45.3" rx="164.81" ry="64.28" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="-44.6" rx="164.29" ry="64.28" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="-20.55" rx="170.23" ry="66.39" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="-22.65" rx="170.23" ry="66.39" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="-21.95" rx="169.71" ry="66.39" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="2.1" rx="172" ry="67.08" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="0" rx="172" ry="67.08" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="0.7" rx="171.48" ry="67.08" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="24.75" rx="170.23" ry="66.39" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="22.65" rx="170.23" ry="66.39" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="23.35" rx="169.71" ry="66.39" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="47.4" rx="164.81" ry="64.28" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="45.3" rx="164.81" ry="64.28" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="46" rx="164.29" ry="64.28" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="70.06" rx="155.36" ry="60.59" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="67.96" rx="155.36" ry="60.59" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="68.66" rx="154.84" ry="60.59" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="92.71" rx="141.07" ry="55.02" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="90.61" rx="141.07" ry="55.02" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="91.31" rx="140.55" ry="55.02" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="115.36" rx="120.23" ry="46.89" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="113.26" rx="120.23" ry="46.89" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="113.96" rx="119.71" ry="46.89" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+<ellipse cx="0" cy="138.01" rx="88.31" ry="34.44" stroke="url(#rim)" stroke-width="1.8" fill="none"/>
+<ellipse cx="0" cy="135.91" rx="88.31" ry="34.44" stroke="url(#rim)" stroke-width="1.32" fill="url(#slab)"/>
+<ellipse cx="0" cy="136.61" rx="87.79" ry="34.44" stroke="url(#lit)" stroke-width="1.2" fill="none"/>
+</g>
+<g transform="rotate(-24)">
+<path d="M-239 0A239 71 0 0 0 239 0" fill="none" stroke="url(#arc)" stroke-width="2.13" opacity="0.94"/>
+<path d="M-239 -1A239 71 0 0 0 239 -1" fill="none" stroke="#edfff4" stroke-width="1.02" opacity="0.93"/>
+<g transform="translate(198 39.76) rotate(24)">
+<circle cx="0" cy="0" r="16.5" fill="url(#ball)" opacity="1" stroke="#2b947f" stroke-width="1.05"/>
+</g>
+</g>
+</g>
+<rect width="800" height="500" filter="url(#grain)" opacity=".085" style="mix-blend-mode:multiply"/>
+</svg>

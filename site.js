@@ -1,7 +1,9 @@
 const nav = document.querySelector('#nav');
 const menu = document.querySelector('.menu-toggle');
 const bar = document.querySelector('header');
-const navLinks = [...nav.querySelectorAll('a')];
+const navLinks = [...nav.querySelectorAll('a'), document.querySelector('.top-contact')];
+menu.hidden = false;
+document.documentElement.classList.add('interactive');
 const sections = navLinks.map(link => document.querySelector(link.hash));
 
 function setMenu(open) {
@@ -28,15 +30,16 @@ document.addEventListener('keydown', event => {
 });
 
 function highlightSection() {
-  let active = 0;
+  bar.classList.toggle('scrolled', scrollY > 6);
+  let active = -1;
   const offset = bar.offsetHeight + innerHeight * .22;
-  for (let i = 1; i < sections.length; i++) {
+  for (let i = 0; i < sections.length; i++) {
     if (sections[i].getBoundingClientRect().top <= offset) active = i;
   }
   if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) active = sections.length - 1;
-  if (navLinks[active].hasAttribute('aria-current')) return;
+  if (navLinks[active]?.hasAttribute('aria-current')) return;
   navLinks.forEach(link => link.removeAttribute('aria-current'));
-  navLinks[active].setAttribute('aria-current', 'location');
+  navLinks[active]?.setAttribute('aria-current', 'location');
 }
 window.addEventListener('scroll', highlightSection, {passive:true});
 window.addEventListener('resize', highlightSection);
@@ -63,7 +66,7 @@ function filterWork(category) {
   if (profile) {
     const link = more.querySelector('a');
     link.firstChild.textContent = profile[0] + ' ';
-    link.href = document.querySelector('.socials [title="' + profile[1] + '"]').href;
+    link.href = document.querySelector('.socials [data-profile="' + profile[1] + '"]').href;
   }
 }
 filters.hidden = false;
